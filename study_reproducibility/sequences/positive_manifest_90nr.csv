@@ -1,0 +1,255 @@
+cluster_id,cluster_size,representative_accession,representative_pe,representative_length,representative_entry_name,representative_protein_name,representative_organism,all_cluster_accessions
+0,1,Q68749,3,3037,POLG_HCVBB,Genome polyprotein,Hepatitis C virus genotype 2c (isolate BEBE1),Q68749
+1,2,P26660,1,3033,POLG_HCVJ6,Genome polyprotein,Hepatitis C virus genotype 2a (isolate HC-J6),P26660;Q99IB8
+2,2,P26661,1,3033,POLG_HCVJ8,Genome polyprotein,Hepatitis C virus genotype 2b (isolate HC-J8),P26661;Q9DHD6
+3,1,Q9QAX1,3,3033,POLG_HCVVA,Genome polyprotein,Hepatitis C virus genotype 2k (isolate VAT96),Q9QAX1
+4,1,Q81487,3,3023,POLG_HCVTR,Genome polyprotein,Hepatitis C virus genotype 3b (isolate Tr-Kj),Q81487
+5,1,Q68798,3,3022,POLG_HCVJL,Genome polyprotein,Hepatitis C virus genotype 6g (isolate JK046),Q68798
+6,2,Q81258,1,3021,POLG_HCVNZ,Genome polyprotein,Hepatitis C virus genotype 3a (isolate NZL1),Q81258;Q81495
+7,1,O92529,3,3019,POLG_HCVT5,Genome polyprotein,Hepatitis C virus genotype 6b (isolate Th580),O92529
+8,2,Q5I2N3,3,3019,POLG_HCV6A,Genome polyprotein,Hepatitis C virus genotype 6a (isolate 6a33),O39927;Q5I2N3
+9,1,Q68801,3,3019,POLG_HCVJK,Genome polyprotein,Hepatitis C virus genotype 3k (isolate JK049),Q68801
+10,1,O92531,3,3016,POLG_HCVVO,Genome polyprotein,Hepatitis C virus genotype 6k (isolate VN405),O92531
+11,1,O92532,3,3015,POLG_HCVVP,Genome polyprotein,Hepatitis C virus genotype 6h (isolate VN004),O92532
+12,2,O39928,1,3014,POLG_HCVEV,Genome polyprotein,Hepatitis C virus genotype 5a (isolate EUH1480),O39928;O91936
+13,1,O92530,3,3013,POLG_HCVVN,Genome polyprotein,Hepatitis C virus genotype 6d (isolate VN235),O92530
+14,3,P26664,1,3011,POLG_HCV1,Genome polyprotein,Hepatitis C virus genotype 1a (isolate 1),P26664;P27958;Q03463
+15,2,Q81754,3,3011,POLG_HCVH9,Genome polyprotein,Hepatitis C virus genotype 1c (isolate HC-G9),Q81754;Q913D4
+16,7,O92972,1,3010,POLG_HCVJ4,Genome polyprotein,Hepatitis C virus genotype 1b (strain HC-J4),O92972;P26662;P26663;P29846;Q00269;Q913V3;Q9WMX2
+17,1,O39929,1,3008,POLG_HCVED,Genome polyprotein,Hepatitis C virus genotype 4a (isolate ED43),O39929
+18,1,Q69140,1,1069,EBNA6_EBVA8,Epstein-Barr nuclear antigen 6,Epstein-Barr virus (strain AG876),Q69140
+19,1,Q3KST0,3,1009,EBNA6_EBVG,Epstein-Barr nuclear antigen 6,Epstein-Barr virus (strain GD1),Q3KST0
+20,1,P03204,1,992,EBNA6_EBVB9,Epstein-Barr nuclear antigen 6,Epstein-Barr virus (strain B95-8),P03204
+21,1,P28284,1,825,ICP0_HHV2H,E3 ubiquitin-protein ligase ICP0,Human herpesvirus 2 (strain HG52),P28284
+22,5,P03073,3,785,LT_POVMA,Large T antigen,Murine polyomavirus (strain A2),P03073;P0DOJ4;P0DOJ5;P0DOJ6;P12905
+23,1,P08393,1,775,ICP0_HHV11,E3 ubiquitin-protein ligase ICP0,Human herpesvirus 1 (strain 17),P08393
+24,1,P03075,3,751,LT_POVHA,Large T antigen,Hamster polyomavirus,P03075
+25,2,P16749,1,744,ICP27_HCMVA,mRNA export factor ICP27 homolog,Human cytomegalovirus (strain AD169),P16749;Q6SW73
+26,1,P03070,1,708,LT_SV40,Large T antigen,Simian virus 40,P03070
+27,3,P16788,1,707,UL97_HCMVA,Serine/threonine protein kinase UL97,Human cytomegalovirus (strain AD169),P16788;Q68101;Q6SW46
+28,3,Q3L6L5,3,699,LT_POVS1,Large T antigen,Simian virus 12 (strain wt100),P03071;P14999;Q3L6L5
+29,1,P04008,3,697,LT_POVLY,Large T antigen,B-lymphotropic polyomavirus,P04008
+30,1,P03072,1,688,LT_POVJC,Large T antigen,JC polyomavirus,P03072
+31,2,P29128,1,676,ICP0_BHV1C,E3 ubiquitin-protein ligase ICP0,Bovine herpesvirus 1.1 (strain Cooper),P29128;P29836
+32,4,P03134,1,672,NS1_MUMIP,Initiator protein NS1,Murine minute virus (strain MVM prototype),P03133;P03134;P07300;P36311
+33,2,Q9PZT1,1,671,NS1_PAVHV,Initiator protein NS1,Human parvovirus B19 (strain HV),P07298;Q9PZT1
+34,3,P12932,3,669,PG023_COWPX,Ankyrin repeat domain-containing protein OPG023,Cowpox virus,A0A7H0DMZ9;P12932;Q8QN36
+35,4,P12929,3,668,NS1_PAVCN,Initiator protein NS1,Canine parvovirus type 2 (isolate Dog/United States/CPV-N/1978),P06431;P12929;P24842;P27438
+36,2,P52502,3,662,NS1_PAVPK,Initiator protein NS1,Porcine parvovirus (strain Kresse),P18547;P52502
+37,1,A8Y984,3,655,LT_POVSM,Large T antigen,Squirrel monkey polyomavirus,A8Y984
+38,1,A5HBG1,1,648,LT_POVWU,Large T antigen,WU polyomavirus,A5HBG1
+39,1,P24597,3,648,LT_POVMK,Large T antigen,Murine polyomavirus (strain Kilham),P24597
+40,1,D3XDS2,1,643,UL97_MUHVS,Serine/threonine protein kinase M97,Murid herpesvirus 1 (strain Smith),D3XDS2
+41,3,P0DOI5,3,641,LT_POVKI,Large T antigen,KI polyomavirus (isolate Stockholm 350),P0DOI5;P0DOI6;P0DOI7
+42,2,Q89268,1,621,REP78_AAV2S,Protein Rep78,Adeno-associated virus 2 (isolate Srivastava/1982),P03132;Q89268
+43,1,P24851,2,619,LT_POVBO,Large T antigen,Bovine polyomavirus,P24851
+44,1,P29832,4,611,VIE3_MUHVS,Immediate-early protein 3,Murid herpesvirus 1 (strain Smith),P29832
+45,1,Q6SWA4,1,608,UL27_HCMVM,Protein UL27,Human cytomegalovirus (strain Merlin),Q6SWA4
+46,1,P13894,3,587,LT_BFPYV,Large T antigen,Budgerigar fledgling disease virus,P13894
+47,4,P19893,1,580,VIE2_HCMVA,Viral transcription factor IE2,Human cytomegalovirus (strain AD169),P06435;P19893;Q6SW29;Q6SWP7
+48,2,P06726,1,559,PP71_HCMVA,Protein pp71,Human cytomegalovirus (strain AD169),F5HBC6;P06726
+49,2,P28990,1,532,ICP0_EHV1B,E3 ubiquitin-protein ligase ICP0,Equine herpesvirus 1 (strain Ab4p),P28990;P84445
+50,2,P10238,1,512,ICP27_HHV11,mRNA export factor,Human herpesvirus 1 (strain 17),P10238;P36295
+51,1,P28276,1,512,ICP27_HHV2H,mRNA export factor,Human herpesvirus 2 (strain HG52),P28276
+52,3,P03169,1,491,VIE1_HCMVT,Immediate early protein IE1,Human cytomegalovirus (strain Towne),F5HCM1;P03169;P13202
+53,1,P12978,1,487,EBNA2_EBVB9,Epstein-Barr nuclear antigen 2,Epstein-Barr virus (strain B95-8),P12978
+54,1,Q83730,1,483,MT5_MYXVL,Ankyrin repeat domain-containing protein M-T5,Myxoma virus (strain Lausanne),Q83730
+55,1,Q69022,3,454,EBNA2_EBVA8,Epstein-Barr nuclear antigen 2,Epstein-Barr virus (strain AG876),Q69022
+56,1,Q3KSV2,3,451,EBNA2_EBVG,Epstein-Barr nuclear antigen 2,Epstein-Barr virus (strain GD1),Q3KSV2
+57,1,P29129,2,410,ICP0_SUHVF,E3 ubiquitin-protein ligase ICP0,Suid herpesvirus 1 (strain Indiana-Funkhauser / Becker),P29129
+58,3,P03191,1,404,EAD_EBVB9,DNA polymerase processivity factor BMRF1,Epstein-Barr virus (strain B95-8),P03191;P0C6Z0;Q3KSU3
+59,1,P24909,3,391,VIE2_MUHVS,Immediate-early protein 2,Murid herpesvirus 1 (strain Smith),P24909
+60,1,Q89584,1,389,DR6_HHV6U,G2/M cell-cycle inhibitor DR6,Human herpesvirus 6A (strain Uganda-1102),Q89584
+61,2,P0C797,1,370,NCAP_BDVV,Nucleoprotein,Borna disease virus (strain V),P0C796;P0C797
+62,4,P03409,1,353,TAX_HTL1A,Protein Tax-1,Human T-cell leukemia virus 1 (strain Japan ATK-1 subtype A),P03409;P0C213;P0C222;P14079
+63,2,Q4U0X7,1,350,TAX_HTL3P,Protein Tax-3,Human T-cell leukemia virus 3 (strain Pyl43),Q0R5R1;Q4U0X7
+64,1,Q9DGW5,1,339,MEQ_GAHVM,Oncoprotein MEQ,Gallid herpesvirus 2 (strain Chicken/Md5/ATCC VR-987),Q9DGW5
+65,3,P0CK53,1,336,CEP2_EBVB9,Cytoplasmic envelopment protein 2,Epstein-Barr virus (strain B95-8),P0CK53;P0CK54;P0CK55
+66,1,P03410,1,331,TAX_HTLV2,Protein Tax-2,Human T-cell leukemia virus 2,P03410
+67,2,P16725,2,325,UL76_HCMVA,Protein UL76,Human cytomegalovirus (strain AD169),P16725;Q6SW66
+68,1,Q00338,3,323,REPA_PASVK,Replication-associated protein A,Panicum streak virus (isolate Kenya),Q00338
+69,1,Q6UDK8,3,318,UL24_PSHV1,Protein UL24,Psittacid herpesvirus 1 (isolate Amazon parrot/-/97-0001/1997),Q6UDK8
+70,1,Q89822,3,314,REPA_SSVN,Replication-associated protein A,Sugarcane streak virus (isolate South Africa),Q89822
+71,1,Q9E6P4,3,304,UL24_GAHVM,Protein UL24 homolog,Gallid herpesvirus 2 (strain Chicken/Md5/ATCC VR-987),Q9E6P4
+72,1,Q88939,1,297,CYCL_WDSV,Retroviral cyclin,Walleye dermal sarcoma virus,Q88939
+73,1,O10372,3,297,OE27_NPVOP,Occlusion-derived virus envelope protein E27,Orgyia pseudotsugata multicapsid polyhedrosis virus,O10372
+74,1,P18921,3,295,REPA_CSMV,Replication-associated protein A,Chloris striate mosaic virus,P18921
+75,1,P31617,3,295,REPA_TYDVA,Replication-associated protein A,Tobacco yellow dwarf virus (strain Australia),P31617
+76,1,A0A0B5AC19,1,293,NSS_SFTSV,Non-structural protein NS-S,SFTS phlebovirus (isolate SFTSV/Human/China/HB29/2010),A0A0B5AC19
+77,1,O39521,1,292,REPA_BEYDV,Replication-associated protein A,Bean yellow dwarf virus,O39521
+78,1,P41702,1,290,E27_NPVAC,Occlusion-derived virus envelope protein E27,Autographa californica nuclear polyhedrosis virus,P41702
+79,2,P03254,1,289,E1A_ADE02,Early E1A protein,Human adenovirus C serotype 2,P03254;P03255
+80,1,Q2HR82,1,286,KBZIP_HHV8P,E3 SUMO-protein ligase K-bZIP,Human herpesvirus 8 type P (isolate GK18),Q2HR82
+81,1,O40987,3,272,REPA_MSVSE,Replication-associated protein A,Maize streak virus genotype C (isolate Set),O40987
+82,3,P03568,3,272,REPA_MSVK,Replication-associated protein A,Maize streak virus genotype A (isolate Kenya),P03568;P14980;P14990
+83,1,Q91MF7,3,272,REPA_MSVRA,Replication-associated protein A,Maize streak virus genotype D (isolate Raw),Q91MF7
+84,1,Q9IGY6,3,272,REPA_MSVTA,Replication-associated protein A,Maize streak virus genotype B (isolate Tas),Q9IGY6
+85,1,P09314,3,272,UL24_EHV1,Protein UL24 homolog,Equine herpesvirus 1 (strain HVS25A),P09314
+86,1,Q91MG1,3,271,REPA_MSVPA,Replication-associated protein A,Maize streak virus genotype E (isolate Pat),Q91MG1
+87,1,P03259,1,266,E1A_ADE12,Early E1A protein,Human adenovirus A serotype 12,P03259
+88,1,P06499,3,266,E1A_ADES7,Early E1A protein,Simian adenovirus serotype 7,P06499
+89,1,P06847,1,264,REPA_WDVS,Replication-associated protein A,Wheat dwarf virus (isolate Sweden),P06847
+90,1,P03256,3,261,E1A_ADE07,Early E1A protein,Human adenovirus B serotype 7,P03256
+91,1,P10407,1,257,E1A_ADE04,Early E1A protein,Human adenovirus E serotype 4,P10407
+92,1,Q2HRB2,2,257,UL24_HHV8P,Protein UL24 homolog,Human herpesvirus 8 type P (isolate GK18),Q2HRB2
+93,1,Q01043,1,254,CGH2_SHV21,Cyclin homolog,Saimiriine herpesvirus 2 (strain 11),Q01043
+94,1,P10542,2,251,E1A_ADE41,Early E1A protein,Human adenovirus F serotype 41,P10542
+95,1,P10541,1,249,E1A_ADE40,Early E1A protein,Human adenovirus F serotype 40,P10541
+96,3,P03206,1,245,BZLF1_EBVB9,Lytic switch protein BZLF1,Epstein-Barr virus (strain B95-8),P03206;Q1HVG1;Q3KSS8
+97,2,P06924,3,240,VE4_HPV05,Protein E4,Human papillomavirus 5,P06924;P26550
+98,2,P14264,3,232,E1A_ADECT,Early E1A protein,Canine adenovirus serotype 2 (strain Toronto A 26-61),P14264;P35981
+99,1,P22421,3,230,VE4_HPV47,Protein E4,Human papillomavirus 47,P22421
+100,1,Q65941,3,230,E1A_ADECC,Early E1A protein,Canine adenovirus serotype 1 (strain CLL),Q65941
+101,1,P06425,3,222,VE4_HPV08,Protein E4,Human papillomavirus type 8,P06425
+102,1,Q67591,3,217,REPA_MISV9,Replication-associated protein A,Miscanthus streak virus (isolate 91),Q67591
+103,1,Q98178,1,217,MC007_MCV1,Protein MC007,Molluscum contagiosum virus subtype 1,Q98178
+104,1,P12534,3,200,E1A_ADEM1,Early E1A 21 kDa protein,Murine adenovirus A serotype 1,P12534
+105,1,A3EXH1,3,185,NS7A_BCHK9,Non-structural protein 7a,Bat coronavirus HKU9,A3EXH1
+106,2,P35982,3,175,E1A_ADECG,Early E1A protein,Canine adenovirus serotype 1 (strain Glaxo),P35982;Q96676
+107,29,P03165,1,154,X_HBVD3,Protein X,Hepatitis B virus genotype D subtype ayw (isolate France/Tiollais/1979),O91531;O93195;P03165;P0C681;P0C686;P0C687;P0C689;P12936;P17102;P20976;P20977;P24026;P69713;P69714;Q4R1S1;Q4R1S9;Q67877;Q67923;Q69027;Q69604;Q80IU5;Q80IU8;Q81163;Q913A9;Q91C38;Q9E6S8;Q9QAX0;Q9QMI3;Q9YZR6
+108,1,P59633,1,154,NS3B_SARS,ORF3b protein,Severe acute respiratory syndrome coronavirus,P59633
+109,5,P0C678,3,154,X_HBVB8,Protein X,Hepatitis B virus genotype B1 (isolate Japan/Ry30/2002),P0C678;P0C685;P20975;Q9PX75;Q9PXA2
+110,3,P12912,3,154,X_HBVCP,Protein X,Chimpanzee hepatitis B virus (isolate United Kingdom/LSH/1988),P12912;Q9J5S3;Q9YJT2
+111,1,P87743,3,154,X_HBVGB,Protein X,Gibbon hepatitis B virus subtype ayw3q (isolate Hope),P87743
+112,4,Q05499,3,154,X_HBVF1,Protein X,Hepatitis B virus genotype F2 (isolate Brazil/w4B),Q05499;Q69607;Q8JMY3;Q99HR6
+113,3,Q8JMY5,3,154,X_HBVH1,Protein X,Hepatitis B virus genotype H (isolate United States/LAS2523/2002),Q8JMY5;Q8JMZ5;Q8JN06
+114,1,Q9IBI5,3,154,X_HBVG3,Protein X,Hepatitis B virus genotype G (isolate IG29227/2000),Q9IBI5
+115,1,O71302,3,152,X_WMHBV,Protein X,Woolly monkey hepatitis B virus (isolate Louisville),O71302
+116,1,P03167,1,141,X_WHV1,Protein X,Woodchuck hepatitis B virus (isolate 1),P03167
+117,5,P11294,2,141,X_WHV6,Protein X,Woodchuck hepatitis B virus (isolate w64/pWS23),P11294;P12913;P12914;P12937;P17401
+118,1,P03168,3,138,X_GSHV,Protein X,Ground squirrel hepatitis virus (strain 27),P03168
+119,1,Q64902,3,138,X_ASHV,Protein X,Arctic squirrel hepatitis virus,Q64902
+120,2,P06933,1,127,VE7_BPV1,Protein E7,Bovine papillomavirus type 1,P06933;P11303
+121,1,Q07852,3,127,VE4_HPV04,Protein E4,Human papillomavirus 4,Q07852
+122,1,Q07873,3,127,VE4_HPV65,Protein E4,Human papillomavirus 65,Q07873
+123,1,P32868,3,125,SIG1S_REOVJ,Protein sigma-1-small,Reovirus type 2 (strain D5/Jones),P32868
+124,1,Q8BDG6,3,124,VE7_BPV5,Protein E7,Bovine papillomavirus type 5,Q8BDG6
+125,4,P59635,1,122,NS7A_SARS,ORF7a protein,Severe acute respiratory syndrome coronavirus,P59635;Q0Q470;Q3I5J0;Q3LZX7
+126,1,P0DTC7,1,121,NS7A_SARS2,ORF7a protein,Severe acute respiratory syndrome coronavirus 2,P0DTC7
+127,5,Q99152,1,121,VP3_CAVC1,Apoptin,Chicken anemia virus (isolate Germany Cuxhaven-1),P54094;P54095;P54096;Q99152;Q9IZU6
+128,1,P03529,3,120,SIG1S_REOVD,Protein sigma-1-small,Reovirus type 3 (strain Dearing),P03529
+129,1,P36709,4,120,E413_ADE12,Probable early E4 13 kDa protein,Human adenovirus A serotype 12,P36709
+130,2,A3EX96,3,119,NS3B_BCHK4,Non-structural protein 3b,Bat coronavirus HKU4,A3EX96;P0C530
+131,1,A3EXD2,3,119,NS3B_BCHK5,Non-structural protein 3b,Bat coronavirus HKU5,A3EXD2
+132,1,P07938,3,119,SIG1S_REOVL,Protein sigma-1-small,Reovirus type 1 (strain Lang),P07938
+133,1,P27225,3,117,VE4_HPV42,Protein E4,Human papillomavirus 42,P27225
+134,1,Q07853,3,117,VE4_HPV63,Protein E4,Human papillomavirus type 63,Q07853
+135,1,P27556,3,114,VE7_HPV41,Protein E7,Human papillomavirus type 41,P27556
+136,1,P06926,3,114,VE4_BPV1,Protein E4,Bovine papillomavirus type 1,P06926
+137,1,P22161,3,113,VE7_MMPV1,Protein E7,Macaca mulata papillomavirus 1,P22161
+138,1,P25483,3,113,VE4_HPV2A,Protein E4,Human papillomavirus type 2a,P25483
+139,1,P36816,3,111,VE7_HPV07,Protein E7,Human papillomavirus 7,P36816
+140,1,P36829,3,111,VE7_HPV40,Protein E7,Human papillomavirus 40,P36829
+141,1,P27963,3,110,VE7_HPVME,Protein E7,Human papillomavirus type ME180,P27963
+142,1,P54668,3,110,VE7_HPV68,Protein E7,Human papillomavirus 68,P54668
+143,1,P51897,3,110,VE4_HPV29,Protein E4,Human papillomavirus 29,P51897
+144,1,K9N4V0,1,109,ORF4A_MERS1,Non-structural protein ORF4a,Middle East respiratory syndrome-related coronavirus (isolate United Kingdom/H123990006/2012),K9N4V0
+145,1,P24837,3,109,VE7_HPV39,Protein E7,Human papillomavirus 39,P24837
+146,1,P50785,3,109,VE7_HPV70,Protein E7,Human papillomavirus type 70,P50785
+147,1,P21736,1,106,VE7_HPV45,Protein E7,Human papillomavirus 45,P21736
+148,1,P11301,3,106,VE4_BPV2,Probable protein E4,Bos taurus papillomavirus 2,P11301
+149,1,P06788,1,105,VE7_HPV18,Protein E7,Human papillomavirus type 18,P06788
+150,1,P05930,3,105,VPR_HV2NZ,Protein Vpr,Human immunodeficiency virus type 2 subtype A (isolate NIH-Z),P05930
+151,1,P17761,3,105,VPR_HV2D1,Protein Vpr,Human immunodeficiency virus type 2 subtype A (isolate D194),P17761
+152,1,P36826,3,105,VE7_HPV30,Protein E7,Human papillomavirus 30,P36826
+153,1,P36832,3,105,VE7_HPV53,Protein E7,Human papillomavirus type 53,P36832
+154,1,P36833,3,105,VE7_HPV56,Protein E7,Human papillomavirus 56,P36833
+155,1,Q80956,3,105,VE7_HPV66,Protein E7,Human papillomavirus 66,Q80956
+156,1,P06938,3,105,VPR_HV2RO,Protein Vpr,Human immunodeficiency virus type 2 subtype A (isolate ROD),P06938
+157,1,P12455,3,105,VPR_HV2SB,Protein Vpr,Human immunodeficiency virus type 2 subtype A (isolate SBLISY),P12455
+158,1,P18046,3,105,VPR_HV2G1,Protein Vpr,Human immunodeficiency virus type 2 subtype A (isolate Ghana-1),P18046
+159,1,P22157,3,105,VE4_HPV57,Protein E4,Human papillomavirus 57,P22157
+160,1,Q74123,3,105,VPR_HV2KR,Protein Vpr,Human immunodeficiency virus type 2 subtype A (isolate KR),Q74123
+161,1,P20884,3,104,VPR_HV2ST,Protein Vpr,Human immunodeficiency virus type 2 subtype A (isolate ST),P20884
+162,1,P36824,3,104,VE7_HPV26,Protein E7,Human papillomavirus type 26,P36824
+163,1,P36827,3,104,VE7_HPV32,Protein E7,Human papillomavirus type 32,P36827
+164,1,Q9JH50,3,104,VE7_HPV69,Protein E7,Human papillomavirus 69,Q9JH50
+165,1,P24111,3,104,VPR_HV2CA,Protein Vpr,Human immunodeficiency virus type 2 subtype A (isolate CAM2),P24111
+166,1,P06430,3,103,VE7_HPV08,Protein E7,Human papillomavirus type 8,P06430
+167,2,P06932,3,103,VE7_HPV05,Protein E7,Human papillomavirus 5,P06932;P26559
+168,1,P22423,3,103,VE7_HPV47,Protein E7,Human papillomavirus 47,P22423
+169,1,P36819,3,103,VE7_HPV12,Protein E7,Human papillomavirus 12,P36819
+170,1,P36830,3,103,VE7_HPV49,Protein E7,Human papillomavirus type 49,P36830
+171,1,P27553,3,103,VE4_HPV41,Protein E4,Human papillomavirus type 41,P27553
+172,1,P03131,3,102,VE7_OVPVD,Protein E7,Odocoileus virginianus papillomavirus 1,P03131
+173,1,P11332,3,102,VE7_PAPVE,Protein E7,European elk papillomavirus,P11332
+174,1,P36822,3,102,VE7_HPV19,Protein E7,Human papillomavirus 19,P36822
+175,1,P36823,3,102,VE7_HPV25,Protein E7,Human papillomavirus 25,P36823
+176,1,P50778,3,102,VE7_HPV20,Protein E7,Human papillomavirus 20,P50778
+177,1,P50811,3,102,VE7_HPV36,Protein E7,Human papillomavirus 36,P50811
+178,1,P26558,3,101,VE7_HPV51,Protein E7,Human papillomavirus 51,P26558
+179,1,P50779,3,101,VE7_HPV21,Protein E7,Human papillomavirus 21,P50779
+180,1,Q02271,3,101,VE7_HPV13,Protein E7,Human papillomavirus 13,Q02271
+181,1,P0C1P6,3,101,VPR_HV2EH,Protein Vpr,Human immunodeficiency virus type 2 subtype B (isolate EHO),P0C1P6
+182,1,P15837,3,101,VPR_HV2D2,Protein Vpr,Human immunodeficiency virus type 2 subtype B (isolate D205),P15837
+183,1,Q76637,3,101,VPR_HV2UC,Protein Vpr,Human immunodeficiency virus type 2 subtype B (isolate UC1),Q76637
+184,1,P50780,3,100,VE7_HPV22,Protein E7,Human papillomavirus 22,P50780
+185,1,Q07857,1,100,VE7_HPV04,Protein E7,Human papillomavirus 4,Q07857
+186,2,Q79668,3,100,VPR_HV1MV,Protein Vpr,Human immunodeficiency virus type 1 group O (isolate MVP5180),Q77375;Q79668
+187,1,Q80908,3,100,VE7_HPV38,Protein E7,Human papillomavirus 38,Q80908
+188,1,Q02265,3,100,VE4_HPV13,Protein E4,Human papillomavirus 13,Q02265
+189,1,P27230,3,99,VE7_HPV35,Protein E7,Human papillomavirus 35,P27230
+190,1,P36831,3,99,VE7_HPV52,Protein E7,Human papillomavirus 52,P36831
+191,1,Q705F5,3,99,VE7_BPV6,Protein E7,Bos taurus papillomavirus 6,Q705F5
+192,1,P17384,3,99,VE4_HPV31,Protein E4,Human papillomavirus 31,P17384
+193,1,P03129,1,98,VE7_HPV16,Protein E7,Human papillomavirus type 16,P03129
+194,1,P04020,1,98,VE7_HPV11,Protein E7,Human papillomavirus 11,P04020
+195,1,P17387,1,98,VE7_HPV31,Protein E7,Human papillomavirus 31,P17387
+196,2,P06464,1,98,VE7_HPV6B,Protein E7,Human papillomavirus type 6b,P06464;Q84292
+197,1,P08350,3,98,VE7_BPV4,Protein E7,Bos taurus papillomavirus 4,P08350
+198,1,P26557,1,98,VE7_HPV58,Protein E7,Human papillomavirus 58,P26557
+199,1,Q02272,3,98,VE7_PCPV1,Protein E7,Pygmy chimpanzee papillomavirus type 1,Q02272
+200,1,Q07859,3,98,VE7_HPV65,Protein E7,Human papillomavirus 65,Q07859
+201,1,Q1A265,3,98,VPR_SIVMB,Protein Vpr,Simian immunodeficiency virus (isolate MB66),Q1A265
+202,1,Q8BDD8,3,98,VE7_BPV3,Protein E7,Bovine papillomavirus type 3,Q8BDD8
+203,15,P05952,1,97,VPR_HV1A2,Protein Vpr,Human immunodeficiency virus type 1 group M subtype B (isolate ARV2/SF2),O12160;P05928;P05950;P05951;P05952;P05954;P12520;P19555;P20883;P20891;P35967;P69726;Q73369;Q75004;Q9WC56
+204,1,P06429,3,97,VE7_HPV33,Protein E7,Human papillomavirus 33,P06429
+205,1,P36828,3,97,VE7_HPV34,Protein E7,Human papillomavirus type 34,P36828
+206,1,P50781,3,97,VE7_HPV23,Protein E7,Human papillomavirus 23,P50781
+207,2,Q80914,3,97,VE7_HPV44,Protein E7,Human papillomavirus 44,Q80914;Q80935
+208,1,Q89759,3,97,VE7_COPV6,Protein E7,Canine oral papillomavirus (strain Y62),Q89759
+209,1,P51896,3,97,VE4_HPV28,Protein E4,Human papillomavirus 28,P51896
+210,3,P05955,3,96,VPR_HV1MA,Protein Vpr,Human immunodeficiency virus type 1 group M subtype A (isolate MAL),P05955;P05956;P12519
+211,1,P0C1P2,3,96,VPR_HV196,Protein Vpr,Human immunodeficiency virus type 1 group M subtype K (isolate 96CM-MP535),P0C1P2
+212,1,P0C1P3,3,96,VPR_HV197,Protein Vpr,Human immunodeficiency virus type 1 group M subtype K (isolate 97ZR-EQTB11),P0C1P3
+213,2,P0C1P4,3,96,VPR_HV1MP,Protein Vpr,Human immunodeficiency virus type 1 group M subtype F2 (isolate MP255),P0C1P4;P0C1P5
+214,3,O41800,3,96,VPR_HV19N,Protein Vpr,Human immunodeficiency virus type 1 group M subtype G (isolate 92NG083),O41800;O70888;O89942
+215,2,O70898,3,96,VPR_HV190,Protein Vpr,Human immunodeficiency virus type 1 group M subtype H (isolate 90CF056),O70898;Q9Q718
+216,1,P17287,3,96,VPR_SIVCZ,Protein Vpr,Simian immunodeficiency virus (isolate CPZ GAB1),P17287
+217,1,P50782,3,96,VE7_HPV24,Protein E7,Human papillomavirus 24,P50782
+218,1,Q80942,3,96,VE7_HPV60,Protein E7,Human papillomavirus type 60,Q80942
+219,3,Q9QSR1,3,96,VPR_HV1VI,Protein Vpr,Human immunodeficiency virus type 1 group M subtype F1 (isolate VI850),O91082;Q9IDV6;Q9QSR1
+220,1,Q9WC65,3,96,VPR_HV1S9,Protein Vpr,Human immunodeficiency virus type 1 group M subtype J (isolate SE9173),Q9WC65
+221,2,P36821,3,95,VE7_HPV17,Protein E7,Human papillomavirus 17,P36821;Q80901
+222,1,Q1A247,3,95,VPR_SIVEK,Protein Vpr,Simian immunodeficiency virus (isolate EK505),Q1A247
+223,1,Q80949,3,95,VE7_HPV61,Protein E7,Human papillomavirus type 61,Q80949
+224,1,Q81019,3,95,VE7_HPV54,Protein E7,Human papillomavirus type 54,Q81019
+225,2,P03130,3,94,VE7_CRPVK,Protein E7,Cottontail rabbit papillomavirus (strain Kansas),P03130;P51895
+226,1,P06465,1,93,VE7_HPV1,Protein E7,Human papillomavirus type 1,P06465
+227,1,P27231,3,93,VE7_HPV42,Protein E7,Human papillomavirus 42,P27231
+228,1,P36817,3,93,VE7_HPV09,Protein E7,Human papillomavirus 9,P36817
+229,1,P36820,3,93,VE7_HPV15,Protein E7,Human papillomavirus 15,P36820
+230,1,Q80921,3,93,VE7_HPV48,Protein E7,Human papillomavirus type 48,Q80921
+231,1,Q80928,3,93,VE7_HPV50,Protein E7,Human papillomavirus type 50,Q80928
+232,1,P27224,3,93,VE4_HPV35,Protein E4,Human papillomavirus 35,P27224
+233,1,P06922,1,92,VE4_HPV16,Protein E4,Human papillomavirus type 16,P06922
+234,1,P22160,3,92,VE7_HPV57,Protein E7,Human papillomavirus 57,P22160
+235,1,P25485,3,92,VE7_HPV2A,Protein E7,Human papillomavirus type 2a,P25485
+236,1,P36825,3,92,VE7_HPV27,Protein E7,Human papillomavirus 27,P36825
+237,2,P06459,3,91,VE4_HPV6B,Protein E4,Human papillomavirus type 6b,P06459;Q84295
+238,1,P24831,3,91,VE4_HPV39,Protein E4,Human papillomavirus 39,P24831
+239,1,Q81022,3,91,VE4_HPV54,Protein E4,Human papillomavirus type 54,Q81022
+240,1,P50784,3,90,VE7_HPV29,Protein E7,Human papillomavirus 29,P50784
+241,1,P04016,3,90,VE4_HPV11,Protein E4,Human papillomavirus 11,P04016
+242,1,Q07858,3,88,VE7_HPV63,Protein E7,Human papillomavirus type 63,Q07858
+243,1,P06791,3,88,VE4_HPV18,Protein E4,Human papillomavirus type 18,P06791
+244,1,P26548,3,88,VE4_HPV51,Protein E4,Human papillomavirus 51,P26548
+245,1,P26549,3,88,VE4_HPV58,Protein E4,Human papillomavirus 58,P26549
+246,1,P50783,3,87,VE7_HPV28,Protein E7,Human papillomavirus 28,P50783
+247,2,Q705D1,3,87,VE7_HPV94,Protein E7,Human papillomavirus type 94,P36818;Q705D1
+248,1,P18100,3,87,VPR_HV2BE,Protein Vpr,Human immunodeficiency virus type 2 subtype A (isolate BEN),P18100
+249,1,P06923,3,83,VE4_HPV1,Protein E4,Human papillomavirus type 1,P06923
+250,1,P06424,3,80,VE4_HPV33,Protein E4,Human papillomavirus 33,P06424
+251,4,P05927,3,78,VPR_HV1B5,Protein Vpr,Human immunodeficiency virus type 1 group M subtype B (isolate BH5),P05927;P69725;P69727;P69728
+252,1,Q65204,3,66,VFE66_ASFB7,Host translation inhibitor E66L,African swine fever virus (strain Badajoz 1971 Vero-adapted),Q65204
+253,1,P0CAN1,3,45,VFE66_ASFP4,Host translation inhibitor E66L,African swine fever virus (isolate Tick/South Africa/Pretoriuskop Pr4/1996),P0CAN1

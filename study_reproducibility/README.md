@@ -148,6 +148,11 @@ run_config.json   # run parameters and embedding metadata
 The main metrics reported are accuracy, recall, precision, F1 score, MCC, and
 ROC-AUC.
 
+## License
+
+This reproducibility package is released under the MIT License. See the
+repository-level `LICENSE` file.
+
 ## Notes
 
 To reproduce only one validation type, set `--validation cv10` or

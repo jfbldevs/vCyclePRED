@@ -70,9 +70,8 @@ The 15B ESM2 model requires substantial computational resources.
 
 ## License
 
-License information will be added with the final public release.
+This repository is released under the MIT License. See `LICENSE`.
 
 ## Citation
 
 Citation details will be added after publication.
-
